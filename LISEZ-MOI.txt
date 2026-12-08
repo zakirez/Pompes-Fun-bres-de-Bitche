@@ -1,0 +1,3 @@
+Ouvrir index.html. Site statique de démonstration. Logo textuel temporaire : fichier original inaccessible, aucune reconstitution. Visuels nouveaux recadrés depuis deux compositions générées : définition variable, illustratifs. Aucun paiement ni publication de données. Formulaire contact ouvre la messagerie. Documents originaux à intégrer. Tarifs transcrits depuis PDF daté du 01/01/2026, indication TTC à confirmer. Sources des documents dans documents/A-INTEGRER.txt. Mentions légales et confidentialité non réécrites : à importer.
+
+V2 : logo fourni, couleur #545EB8, animation lettre par lettre, 8 nouvelles photos illustratives sans pictogrammes. Les visuels proviennent de recadrages natifs d’environ 438 x 438 px (pas des photos Full HD).
